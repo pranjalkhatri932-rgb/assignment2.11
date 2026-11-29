@@ -1,4 +1,4 @@
-public class voidcat {
+public class Voidcat {
 
         String name;
         int chaoslevel;
