@@ -1,0 +1,1 @@
+phase 1 I didn't need to do much here i just created a new class called void cat which will have the inital feture/ attributes like name and chaos level stored in 2 intance varible named the same. What this does is it will give me something to work on in this project just as the defination of class we are just creating a blue print for now.
