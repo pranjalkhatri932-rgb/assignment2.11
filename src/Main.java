@@ -11,5 +11,8 @@ public class Main {
         System.out.println("A void cat has surfaced");
         System.out.println("Name: " + cat1.name);
         System.out.println("It's chaose level is " + cat1.chaoslevel);
+
+        cat1.phaseshift();
+        System.out.println("It's " + cat1.chaoslevel);
         }
     }
