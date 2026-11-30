@@ -12,7 +12,7 @@ public class Voidcat {
             else {
                 chaoslevel = chaoslevel - change;
             }
-            System.out.println("new chose level"+ chaoslevel);
+
 
             }
         }

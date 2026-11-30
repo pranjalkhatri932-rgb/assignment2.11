@@ -4,5 +4,8 @@ phase 2
 
 Phase 3 
 I have added a method in voidcat called phaseshift what that does is when ever that method is called it will change the chaose level randomly either adding or sutracting it by a number from 1 to 10 
-due to a logic i had used using the java function Math.random
+due to a logic i had used using the java function Math.random. Using method in a seprate class helped me mange the code more effectifely 
+
+phase 4 
+When we phase shift cat 2 we are calling cat 2 not cat1 every cat or a new instance varible has their own features given to them by me. In short they are a diffrent obect on their own with diffrent set of features unique to all of them. in this phase the only problem i had was my code did start to look messy so i had to change comuple of systems.print to make it look better. 
 
